@@ -29,6 +29,9 @@ juce_add_plugin(m7mdvoice
     COPY_PLUGIN_AFTER_BUILD FALSE
 )
 
+# Generate JuceHeader.h and add its generated include directory to the target.
+juce_generate_juce_header(m7mdvoice)
+
 target_sources(m7mdvoice PRIVATE
     Source/PluginProcessor.cpp
     Source/PluginProcessor.h
